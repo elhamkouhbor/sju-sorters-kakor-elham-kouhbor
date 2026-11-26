@@ -192,7 +192,12 @@ header {padding-top:25px;}
  margin:8px 0;
  }
 
-nav a:link, nav a:visited {display:block;}
+nav a:link, nav a:visited {display:block;
+ font-size:14px;
+ padding-left:4px;
+ padding-right:4px;
+ white-space:nowrap;
+}
  main{width:92%;}
  #om-traditionen {padding:18px;}
 article {padding:18px;}
